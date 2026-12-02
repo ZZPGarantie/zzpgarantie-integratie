@@ -1,0 +1,38 @@
+/*
+ * Alles wat de ZZP Garantie-koppeling aan de site toevoegt. Neem de variabelen
+ * over uit je eigen huisstijl, zodat de knop eruitziet als je eigen knoppen.
+ */
+:root { --zzpg-accent: var(--brand, #1f5f8b); --zzpg-accent-d: var(--brand-d, #174a6d); --zzpg-ok: #3f9a5c; --zzpg-mint: #eaf6ee; }
+
+.zzpg-box { display: block; border: 1px solid var(--zzpg-ok); background: var(--zzpg-mint); border-radius: 12px; padding: 18px 20px; margin-bottom: 22px; color: inherit; text-decoration: none; }
+.zzpg-box p { margin: 8px 0; }
+.zzpg-box--done { display: flex; gap: 10px; align-items: center; font-weight: 600; }
+.zzpg-box__head { display: flex; gap: 10px; align-items: center; }
+.zzpg-pill { display: inline-flex; gap: 6px; align-items: center; background: #fff; border: 1px solid var(--zzpg-ok); color: var(--zzpg-ok); border-radius: 999px; padding: 2px 10px; font-size: 13px; font-weight: 600; }
+.zzpg-pill--ok { background: var(--zzpg-ok); color: #fff; } .zzpg-pill--ok .zzpg-check circle { fill: #fff; } .zzpg-pill--ok .zzpg-check path { stroke: var(--zzpg-ok); }
+.zzpg-perks { list-style: none; padding: 0; margin: 10px 0 16px; display: grid; gap: 6px; }
+.zzpg-perks li { display: flex; gap: 8px; align-items: center; }
+.zzpg-box__small { font-size: 14px; }
+.zzpg-link { background: none; border: 0; padding: 0; font: inherit; color: var(--zzpg-accent); text-decoration: underline; cursor: pointer; }
+.zzpg-or { text-align: center; margin-top: 14px; font-size: 13px; color: #6b7785; } .zzpg-or span { background: var(--zzpg-mint); padding: 0 8px; }
+.zzpg-error { color: #b3261e; font-weight: 600; }
+
+/* De wallet-knop is een web component; je stijlt hem via zijn parts. */
+.zzpg-button nl-wallet-button { display: block; }
+.zzpg-button nl-wallet-button::part(button) { width: 100%; height: 48px; padding: 0 24px; border-radius: 8px; background: var(--zzpg-accent); border: 1px solid var(--zzpg-accent); cursor: pointer; }
+.zzpg-button nl-wallet-button::part(button):hover { background: var(--zzpg-accent-d); }
+.zzpg-button nl-wallet-button::part(button-span) { font: 600 16px system-ui, sans-serif; color: #fff; }
+
+/* De ingelogde pagina. */
+.mijn-hero { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 28px; }
+.mijn-hero h1 { margin: 0 12px 0 0; font-size: 34px; }
+.mijn-user { display: flex; gap: 16px; align-items: center; } .mijn-user span { display: grid; text-align: right; } .mijn-user small { color: #6b7785; }
+.lead { display: flex; gap: 8px; align-items: center; color: var(--zzpg-ok); font-weight: 600; margin: 0 0 14px; }
+.facts { margin: 0 0 16px; display: grid; gap: 10px; }
+.facts div { display: grid; grid-template-columns: 170px 1fr; gap: 10px; border-bottom: 1px solid #eef1f4; padding-bottom: 8px; }
+.facts dt { color: #6b7785; } .facts dd { margin: 0; font-weight: 600; }
+.status { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+.status li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; align-items: start; color: #6b7785; }
+.status li.done { color: inherit; font-weight: 600; }
+.status li small { grid-column: 2; font-weight: 400; color: #6b7785; }
+.status li i { width: 18px; height: 18px; border-radius: 50%; border: 2px solid #c9d2dc; margin-top: 3px; }

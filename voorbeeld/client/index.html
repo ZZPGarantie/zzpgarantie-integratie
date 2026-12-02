@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="data:," />
+  <title>Voorbeeldbureau · aanmelden als zzp'er</title>
+  <link rel="stylesheet" href="/src/site.css" />
+</head>
+<body>
+  <!--
+    Dit is "jouw site": gewone HTML. De wallet komt erbij via één placeholder
+    (#zzpg-wallet) en één script (src/main.tsx). De rest van de pagina blijft
+    zoals hij is, ook het formulier voor bezoekers zonder wallet.
+  -->
+  <header class="site-head">
+    <a class="logo" href="/">Voorbeeld<b>bureau</b></a>
+    <nav><a href="#">Opdrachten</a><a href="#">Voor opdrachtgevers</a><a href="#aanmelden" class="btn">Aanmelden</a></nav>
+  </header>
+
+  <section class="hero">
+    <h1>Opdrachten voor zelfstandige vakmensen</h1>
+    <p>Meld je aan, en we zoeken opdrachten die bij je passen.</p>
+  </section>
+
+  <section class="aanmelden" id="aanmelden">
+    <div class="card">
+      <h2>Aanmelden als zzp'er</h2>
+
+      <!-- Hier rendert de wallet-knop. -->
+      <div id="zzpg-wallet"></div>
+
+      <form id="aanmeldformulier" class="form">
+        <label>Naam<input name="naam" required /></label>
+        <label>Bedrijfsnaam<input name="bedrijf" required /></label>
+        <label>KvK-nummer<input name="kvk" inputmode="numeric" required /></label>
+        <label>E-mail<input name="email" type="email" required /></label>
+        <label>Telefoon<input name="telefoon" type="tel" /></label>
+        <p class="hint">Stuur na aanmelden een KvK-uittreksel, een kopie van je legitimatie en je verzekeringspolis mee.</p>
+        <button class="btn" type="submit">Aanmelden</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-foot">Voorbeeldbureau is fictief. Dit is een voorbeeld van een ZZP Garantie-koppeling.</footer>
+
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>

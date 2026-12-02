@@ -1,0 +1,23 @@
+/* "Jouw site": de stijl van het fictieve Voorbeeldbureau. Niets hiervan is nodig voor de koppeling. */
+:root { --ink: #1d2a3a; --muted: #5b6878; --brand: #1f5f8b; --brand-d: #174a6d; --bg: #f5f7fa; --line: #dde3ea; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+.site-head { display: flex; justify-content: space-between; align-items: center; padding: 18px 40px; background: #fff; border-bottom: 1px solid var(--line); }
+.logo { font-size: 22px; color: var(--ink); text-decoration: none; } .logo b { color: var(--brand); }
+.site-head nav { display: flex; gap: 24px; align-items: center; } .site-head nav a { color: var(--ink); text-decoration: none; }
+.btn { display: inline-block; background: var(--brand); color: #fff !important; border: 0; border-radius: 8px; padding: 12px 22px; font: 600 16px inherit; cursor: pointer; text-decoration: none; }
+.btn:hover { background: var(--brand-d); }
+.hero { padding: 64px 40px 40px; text-align: center; } .hero h1 { font-size: 40px; margin: 0 0 8px; } .hero p { color: var(--muted); font-size: 19px; margin: 0; }
+.aanmelden { display: grid; place-items: center; padding: 0 20px 60px; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 28px 30px; width: 100%; max-width: 560px; }
+.card h2 { margin: 0 0 16px; }
+.form { display: grid; gap: 14px; }
+.form label { display: grid; gap: 5px; font-weight: 600; font-size: 14px; }
+.form input { font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; font-weight: 400; }
+.hint { color: var(--muted); font-size: 14px; margin: 0; }
+.thanks { font-weight: 600; }
+.site-foot { text-align: center; color: var(--muted); font-size: 13px; padding: 30px; }
+.mijn { max-width: 1040px; margin: 0 auto; padding: 40px 20px; }
+.mijn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+.mijn-grid .card { max-width: none; }
+@media (max-width: 800px) { .mijn-grid { grid-template-columns: 1fr; } }
