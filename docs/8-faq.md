@@ -1,7 +1,7 @@
 # 8. Veelgestelde vragen
 
 **Wat kost het?**
-Neem contact op met ZZP Garantie (`<partner-e-mailadres>`).
+Neem contact op met ZZP Garantie (bram@zzpgarantie.nl).
 
 **Moet de zzp'er een account bij ons hebben?**
 Nee. De wallet is het inloggen. Wil je zelf accounts bijhouden, gebruik dan het

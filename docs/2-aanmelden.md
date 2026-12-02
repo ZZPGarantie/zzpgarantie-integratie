@@ -5,7 +5,7 @@ Garantie maakt die voor je aan.
 
 ## Wat je aanlevert
 
-Mail `<partner-e-mailadres>` met:
+Mail bram@zzpgarantie.nl met:
 
 | | Voorbeeld |
 |---|---|

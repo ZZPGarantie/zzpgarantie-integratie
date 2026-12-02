@@ -53,5 +53,5 @@ voorbeeld/
 
 ## Hulp nodig?
 
-Mail ZZP Garantie: `<partner-e-mailadres>`. We helpen je met de aanvraag van je
+Mail ZZP Garantie: bram@zzpgarantie.nl. We helpen je met de aanvraag van je
 dienst, en kijken mee als je de koppeling test.
